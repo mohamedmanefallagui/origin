@@ -1,0 +1,2 @@
+- ajouter la recherche
+- ajouter les favoris
